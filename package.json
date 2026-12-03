@@ -16,7 +16,10 @@
     "cjk.js",
     "errors.js",
     "npak-icon.png",
-    "README.md"
+    "README.md",
+    "common_s.js",
+    "symbols.js",
+    "setup.js"
   ],
   "dependencies": {
     "chalk-palette": "*"
