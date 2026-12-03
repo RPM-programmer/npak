@@ -1,6 +1,6 @@
 const path = require("path");
 const TIER_3_POPULAR_EMOJI = require(path.join(__dirname, "emoji_codes.js"));
-const TIER_2_COMMON_SYMBOLS = require(path.join(__dirname, "symbols.js"));
+const TIER_2_COMMON_SYMBOLS = require(path.join(__dirname, "common.js"));
 const TIER_1_ULTRA_COMMON =
   " \n\r\t" +
   "оеаинтсрвлкмдпуяыьгзбчйхжшюцщэфъё" +
